@@ -1,5 +1,28 @@
 # MOSS 配置示例仓 · MOSS Config Examples
 
+## MOSS Developer Testing Program (15–20 Seats · $20 Credit Each)
+
+MOSS provides unified API access to 42 named models across both OpenAI and Anthropic protocols — compatible with any coding tool, desktop client, agent workflow, or SDK supporting custom base URLs. Zero privacy retention, transparent cache billing, public status page.
+
+We are opening 15–20 testing seats with **$20 API credit** each (valid through Dec 26, 2026) for frequent API developers. Reply in the [Discussion](https://github.com/Evergre7n/moss-configs/discussions/1) with your GitHub profile and primary workflow to apply.
+
+https://www.moss.online
+
+---
+
+## MOSS 开发者实测计划（15–20 个名额 · 每位 $20 额度）
+
+MOSS 开发者实测计划开放 15–20 个名额，每位发放 $20 API 额度（有效期至 2026-12-26）。
+
+单 Key 覆盖 42 款原名模型，兼容 OpenAI 与 Anthropic 双协议，适配各类编程工具、桌面客户端、工作流与 SDK。全站 0 隐私留存，实时状态公开可查。
+
+评论或私信附 GitHub 主页及常用工具即可申请，或直接在 [Discussion](https://github.com/Evergre7n/moss-configs/discussions/1) 回帖。
+
+https://www.moss.online
+
+---
+
+
 **中文** ｜ [English](#english)
 
 > 只改 Base URL 就能用 · 42 款在售模型真名直连 · OpenAI 与 Anthropic 双协议
