@@ -170,3 +170,9 @@ Four tiers: ¥9.9 / ¥30 / ¥80 / ¥200. Credit and validity follow `GET /v1/pla
 ### Disclaimer
 
 This repository only contains configuration examples and notes, and **contains no keys**. Prices, model lists and features follow the live endpoints.
+
+## 许可 / License
+
+原创配置示例和文档采用 [Banthropic 1.0](LICENSE.zh-CN.txt)。适用范围和署名见 [NOTICE.md](NOTICE.md)。
+
+The original configuration examples and documentation use [Banthropic 1.0](LICENSE). See [NOTICE.md](NOTICE.md) for scope and credits.
